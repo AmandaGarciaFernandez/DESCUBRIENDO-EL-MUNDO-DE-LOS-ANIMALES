@@ -71,9 +71,9 @@
   <string role="key" value="_intendedEndUserRoleType"></string>
   <unicode value=""></unicode>
   <string role="key" value="_isChanged"></string>
-  <bool value="1"></bool>
+  <bool value="0"></bool>
   <string role="key" value="_isTemplate"></string>
-  <bool value="1"></bool>
+  <bool value="0"></bool>
   <string role="key" value="_lang"></string>
   <unicode value="es"></unicode>
   <string role="key" value="_learningResourceType"></string>
@@ -85,7 +85,7 @@
    <unicode value="Unidad"></unicode>
   </list>
   <string role="key" value="_name"></string>
-  <unicode value="newPackage"></unicode>
+  <unicode value="DESCUBRIENDO_EL_MUNDO"></unicode>
   <string role="key" value="_nextIdeviceId"></string>
   <int value="11"></int>
   <string role="key" value="_nextNodeId"></string>
@@ -234,7 +234,7 @@
      <string role="key" value="exe.engine.node.Node.persistenceVersion"></string>
      <int value="2"></int>
      <string role="key" value="exportType"></string>
-     <string value="singlepage"></string>
+     <string value="website"></string>
      <string role="key" value="last_full_node_path"></string>
      <string value="exe-node:DESCUBRIENDO%20EL%20MUNDO%20DE%20LOS%20ANIMALES"></string>
      <string role="key" value="parent"></string>
@@ -400,7 +400,7 @@
         <string role="key" value="exe.engine.node.Node.persistenceVersion"></string>
         <int value="2"></int>
         <string role="key" value="exportType"></string>
-        <string value="singlepage"></string>
+        <string value="website"></string>
         <string role="key" value="last_full_node_path"></string>
         <string value="exe-node:DESCUBRIENDO%20EL%20MUNDO%20DE%20LOS%20ANIMALES:Descripci%C3%B3n%20de%20la%20SD"></string>
         <string role="key" value="parent"></string>
@@ -557,7 +557,7 @@
         <string role="key" value="exe.engine.node.Node.persistenceVersion"></string>
         <int value="2"></int>
         <string role="key" value="exportType"></string>
-        <string value="singlepage"></string>
+        <string value="website"></string>
         <string role="key" value="last_full_node_path"></string>
         <string value="exe-node:DESCUBRIENDO%20EL%20MUNDO%20DE%20LOS%20ANIMALES:INTENCI%C3%93N%20EDUCATIVA"></string>
         <string role="key" value="parent"></string>
@@ -734,7 +734,7 @@
         <string role="key" value="exe.engine.node.Node.persistenceVersion"></string>
         <int value="2"></int>
         <string role="key" value="exportType"></string>
-        <string value="singlepage"></string>
+        <string value="website"></string>
         <string role="key" value="last_full_node_path"></string>
         <string value="exe-node:DESCUBRIENDO%20EL%20MUNDO%20DE%20LOS%20ANIMALES:ELEMENTOS%20CURRICULARES"></string>
         <string role="key" value="parent"></string>
@@ -890,7 +890,7 @@
         <string role="key" value="exe.engine.node.Node.persistenceVersion"></string>
         <int value="2"></int>
         <string role="key" value="exportType"></string>
-        <string value="singlepage"></string>
+        <string value="website"></string>
         <string role="key" value="last_full_node_path"></string>
         <string value="exe-node:DESCUBRIENDO%20EL%20MUNDO%20DE%20LOS%20ANIMALES:METODOLOG%C3%8DAS%20ACTIVAS"></string>
         <string role="key" value="parent"></string>
@@ -1042,7 +1042,7 @@
         <string role="key" value="exe.engine.node.Node.persistenceVersion"></string>
         <int value="2"></int>
         <string role="key" value="exportType"></string>
-        <string value="singlepage"></string>
+        <string value="website"></string>
         <string role="key" value="last_full_node_path"></string>
         <string value="exe-node:DESCUBRIENDO%20EL%20MUNDO%20DE%20LOS%20ANIMALES:VINCULACI%C3%93N%20CON%20PROYECTOS%20Y%20PROGRAMAS%20DEL%20CENTRO%20"></string>
         <string role="key" value="parent"></string>
@@ -1198,7 +1198,7 @@
         <string role="key" value="exe.engine.node.Node.persistenceVersion"></string>
         <int value="2"></int>
         <string role="key" value="exportType"></string>
-        <string value="singlepage"></string>
+        <string value="website"></string>
         <string role="key" value="last_full_node_path"></string>
         <string value="exe-node:DESCUBRIENDO%20EL%20MUNDO%20DE%20LOS%20ANIMALES:ACTIVIDADES%20COMPLEMENTARIAS%20Y%20EXTRAESCOLARES"></string>
         <string role="key" value="parent"></string>
@@ -1495,7 +1495,7 @@
         <string role="key" value="exe.engine.node.Node.persistenceVersion"></string>
         <int value="2"></int>
         <string role="key" value="exportType"></string>
-        <string value="singlepage"></string>
+        <string value="website"></string>
         <string role="key" value="last_full_node_path"></string>
         <string value="exe-node:DESCUBRIENDO%20EL%20MUNDO%20DE%20LOS%20ANIMALES:ATRIBUCI%C3%93N%20Y%20FICHERO%20DESCARGABLE"></string>
         <string role="key" value="parent"></string>
@@ -1531,8 +1531,6 @@
   <string role="key" value="_templateFile"></string>
   <string value="Base"></string>
   <string role="key" value="backgroundImgTile"></string>
-  <bool value="0"></bool>
-  <string role="key" value="compatibleWithVersion9"></string>
   <bool value="0"></bool>
   <string role="key" value="currentNode"></string>
   <reference key="25"></reference>
